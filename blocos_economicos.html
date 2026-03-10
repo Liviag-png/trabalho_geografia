@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Blocos Econômicos</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter', sans-serif;
+}
+
+body{
+background:linear-gradient(120deg,#eef2f7,#dfe9f3);
+color:#333;
+}
+
+/* BANNER */
+
+.banner{
+
+height:65vh;
+
+background:
+linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.65)),
+url("https://images.unsplash.com/photo-1529107386315-e1a2ed48a620");
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+
+color:white;
+padding:20px;
+
+}
+
+.banner h1{
+
+font-size:60px;
+margin-bottom:15px;
+font-weight:700;
+letter-spacing:1px;
+
+}
+
+.banner p{
+
+font-size:22px;
+max-width:700px;
+margin:auto;
+opacity:0.9;
+
+}
+
+
+
+/* SEÇÃO TEXTO */
+
+.secao{
+
+padding:90px 12%;
+text-align:center;
+
+}
+
+.secao h2{
+
+font-size:38px;
+margin-bottom:25px;
+color:#1f3a60;
+
+}
+
+.texto{
+
+font-size:19px;
+line-height:1.9;
+max-width:900px;
+margin:auto;
+color:#555;
+
+}
+
+
+
+/* CARDS */
+
+.cards{
+
+padding:60px 12%;
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+gap:35px;
+
+}
+
+.card{
+
+background:white;
+
+padding:40px;
+
+border-radius:15px;
+
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+
+border-top:5px solid #1f3a60;
+
+transition:0.4s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+box-shadow:0 15px 40px rgba(0,0,0,0.2);
+
+}
+
+.card h3{
+
+margin-bottom:15px;
+color:#1f3a60;
+font-size:22px;
+
+}
+
+.card ul{
+
+padding-left:20px;
+line-height:1.9;
+color:#555;
+
+}
+
+
+
+/* FRASE */
+
+.frase{
+
+background:linear-gradient(135deg,#1f3a60,#2c5aa0);
+
+color:white;
+
+text-align:center;
+
+padding:90px 20px;
+
+}
+
+.frase h2{
+
+font-size:34px;
+max-width:800px;
+margin:auto;
+line-height:1.6;
+
+}
+
+
+
+/* FOOTER */
+
+footer{
+
+background:#0e1f35;
+
+color:white;
+
+text-align:center;
+
+padding:25px;
+
+font-size:14px;
+
+}
+
+
+
+@media(max-width:768px){
+
+.banner h1{
+font-size:42px;
+}
+
+.banner p{
+font-size:18px;
+}
+
+.secao{
+padding:60px 8%;
+}
+
+}
+
+
+
+
+
+
+.banner{
+height:60vh;
+position:relative;
+overflow:hidden;
+color:white;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+
+.slide{
+position:absolute;
+width:100%;
+height:100%;
+
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+
+background-size:cover;
+background-position:center;
+
+opacity:0;
+transition:1s;
+padding:20px;
+}
+.slide:nth-child(1){
+background:
+linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1920");
+}
+
+.slide:nth-child(2){
+background:
+linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url("https://images.unsplash.com/photo-1460472178825-e5240623afd5?q=80&w=1920");
+}
+
+.slide:nth-child(3){
+background:
+linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url("https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=1920");
+}
+
+.slide.ativo{
+opacity:1;
+}
+
+.banner h1{
+font-size:55px;
+margin-bottom:10px;
+}
+
+.banner p{
+font-size:20px;
+max-width:600px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.voltar{
+padding:10px 20px;
+background:#0a2a66;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+margin:20px;
+font-size:16px;
+transition:0.3s;
+}
+
+.voltar:hover{
+background:#1842a3;
+}
+
+
+</style>
+</head>
+
+<body>
+<!-- BANNER CARROSSEL -->
+
+<section class="banner">
+
+<div class="slide ativo">
+<h1>Blocos Econômicos</h1>
+<p>Uniões estratégicas entre países que moldam o comércio e a economia mundial.</p>
+</div>
+
+<div class="slide">
+<h1>Comércio Internacional</h1>
+<p>A cooperação entre países fortalece a economia global.</p>
+</div>
+
+<div class="slide">
+<h1>Integração Econômica</h1>
+<p>Blocos econômicos aumentam o desenvolvimento e as oportunidades.</p>
+</div>
+
+</section>
+
+
+<button onclick="voltarPagina()" class="voltar">⬅ Voltar</button>
+<!-- O QUE É -->
+
+<section class="secao">
+
+<h2>O que são Blocos Econômicos?</h2>
+
+<p class="texto">
+
+Blocos econômicos são acordos formados entre países com o objetivo de facilitar relações comerciais,
+reduzir barreiras econômicas e promover integração entre as nações participantes.
+
+Essas alianças permitem que os países fortaleçam suas economias e ampliem sua participação
+no comércio internacional, criando oportunidades de crescimento e desenvolvimento econômico.
+
+</p>
+
+</section>
+
+
+
+<!-- CARDS -->
+
+<section class="cards">
+
+<div class="card">
+
+<h3>🎯 Objetivos</h3>
+
+<ul>
+
+<li>Reduzir impostos sobre produtos</li>
+<li>Facilitar o comércio internacional</li>
+<li>Promover cooperação econômica</li>
+<li>Fortalecer as economias nacionais</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h3>✅ Vantagens</h3>
+
+<ul>
+
+<li>Maior circulação de produtos</li>
+<li>Redução de custos comerciais</li>
+<li>Integração econômica</li>
+<li>Maior competitividade global</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h3>⚠️ Desafios</h3>
+
+<ul>
+
+<li>Diferenças econômicas entre países</li>
+<li>Conflitos políticos</li>
+<li>Dificuldade em decisões conjuntas</li>
+<li>Dependência econômica</li>
+
+</ul>
+
+</div>
+
+</section>
+
+
+
+<!-- FRASE -->
+
+<section class="frase">
+
+<h2>A cooperação internacional fortalece o crescimento econômico global.</h2>
+
+</section>
+
+
+
+<footer>
+<p>Geopolítica e Economia Global • 2026</p>
+
+</footer>
+
+
+</body>
+</html>
+
+<script>
+
+
+
+let slides = document.querySelectorAll(".slide")
+let index = 0
+
+function trocarSlide(){
+
+slides[index].classList.remove("ativo")
+
+index++
+
+if(index >= slides.length){
+index = 0
+}
+
+slides[index].classList.add("ativo")
+
+}
+
+setInterval(trocarSlide,4000)
+
+
+
+
+
+
+
+
+function voltarPagina(){
+history.back();
+}
+</script>

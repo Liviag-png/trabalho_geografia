@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Blocos Econômicos</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+
+<style>
+
+
+    *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+}
+
+body{
+background:#f2f4f7;
+}
+
+
+/* MENU */
+
+header{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+background:#1e3a5f;
+
+color:white;
+
+padding:18px 80px;
+
+}
+
+nav a{
+
+color:white;
+margin-left:25px;
+text-decoration:none;
+
+}
+
+nav a:hover{
+
+color:#ffd34d;
+
+}
+
+
+/* BANNER */
+
+.banner{
+
+height:500px;
+
+background:
+linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+url("economia.jpg");
+
+background-size:cover;
+
+background-position:center;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+color:white;
+
+padding:40px;
+
+}
+
+.banner h1{
+
+font-size:55px;
+
+}
+
+.banner h2{
+
+color:#ffd34d;
+margin-top:10px;
+
+}
+
+.banner p{
+
+margin-top:15px;
+
+}
+
+
+
+/* INFO BOXES */
+
+.info{
+
+display:flex;
+justify-content:center;
+
+gap:40px;
+
+padding:60px;
+
+}
+
+.box{
+
+width:420px;
+
+padding:30px;
+
+border-radius:10px;
+
+color:#333;
+
+background:white;
+
+box-shadow:0 8px 20px rgba(0,0,0,0.1);
+
+}
+
+.box.azul{
+
+border-top:6px solid #1e3a5f;
+
+}
+
+.box.laranja{
+
+border-top:6px solid #e06a2c;
+
+}
+
+.box button{
+
+margin-top:20px;
+
+padding:10px 20px;
+
+border:none;
+
+background:#1e3a5f;
+
+color:white;
+
+cursor:pointer;
+
+border-radius:4px;
+
+}
+
+
+
+/* BLOCOS */
+
+.blocos{
+
+text-align:center;
+
+padding:60px;
+
+}
+
+.blocos-grid{
+
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:25px;
+
+margin-top:30px;
+
+}
+
+.bloco{
+
+width: 300px;
+
+
+background:white;
+
+padding:15px;
+
+border-radius:8px;
+
+box-shadow:0 6px 15px rgba(0,0,0,0.1);
+
+}
+
+.bloco img{
+
+width:100%;
+height:110px;
+
+object-fit:cover;
+
+border-radius:5px;
+height: 200px;
+}
+
+.explorar{
+
+margin-top:30px;
+
+padding:12px 25px;
+
+background:#1e3a5f;
+
+color:white;
+
+border:none;
+
+border-radius:5px;
+
+}
+
+
+
+/* ARTIGOS */
+
+.artigos{
+
+text-align:center;
+
+padding:60px;
+
+}
+
+.artigos-grid{
+
+display:flex;
+justify-content:center;
+
+gap:30px;
+
+margin-top:30px;
+
+}
+
+.artigo{
+
+background:white;
+
+width:280px;
+
+padding:15px;
+
+border-radius:8px;
+
+box-shadow:0 6px 15px rgba(0,0,0,0.1);
+
+}
+
+.artigo img{
+
+width:100%;
+height:160px;
+
+object-fit:cover;
+
+border-radius:5px;
+
+margin-bottom:10px;
+
+}
+
+
+
+
+a{
+text-decoration: none;
+color: inherit;
+}
+
+
+
+.bloco{
+cursor:pointer;
+}
+
+.artigo{
+cursor:pointer;
+}
+
+button{
+cursor:pointer;
+}
+
+
+.container-artigos{
+
+display:flex;
+
+justify-content:center;
+
+align-items:flex-start;
+
+gap:30px;
+
+width:100%;
+
+}
+
+
+.artigo{
+
+width:260px;
+
+background:white;
+
+padding:15px;
+
+border-radius:10px;
+
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+text-align:center;
+
+}
+
+.artigo img{
+
+width:100%;
+
+height:150px;
+
+object-fit:cover;
+
+border-radius:5px;
+
+}
+
+
+
+.hero{
+    height:100vh;
+    background-image:  url("https://conceito.de/wp-content/uploads/2023/10/european-union-1328256_1280.png"); /* coloque aqui a imagem */
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero-text h1{
+    font-size:60px;
+    color:rgb(0, 0, 0);
+    font-weight:700;
+    
+}
+
+.hero-text h2{
+    font-size:32px;
+    color:#fa0000;
+    margin-top:10px;
+}
+
+
+.h4{
+ font-size: 60px;
+ font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.ppp{
+ font-size: 20px;
+
+}
+
+
+
+
+
+
+
+</style>
+<body>
+
+<header>
+
+<div class="logo">🌐 GEOPOLÍTICA GLOBAL</div>
+
+
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <BR><BR><BR><BR><BR><BR> <BR><BR><BR><BR><BR><BR> <BR><BR><BR><BR><BR><BR>
+        <h1>Blocos Econômicos:</h1>
+    
+        <h2>Cooperação e Competição</h2>
+       
+    </div>
+</section>
+
+</section>
+
+
+<section class="info">
+
+<div class="box azul">
+
+<h3>🌎 O que são os Blocos Econômicos?</h3>
+
+<p>
+Grupos de países que se unem para promover o comércio
+e o desenvolvimento econômico regional.
+</p>
+<button onclick="window.location.href='blocos_economicos.html'">
+Leia Mais
+</button>
+
+</div>
+
+
+<div class="box laranja">
+
+<h3>🤝 Cooperação e Competição</h3>
+
+<p>
+Como os blocos econômicos equilibram
+cooperação e competição global.
+</p>
+
+
+<button onclick="window.location.href='cc.html'">
+Saiba Mais
+</button>
+
+</div>
+
+</section>
+
+
+
+<section class="blocos">
+
+
+<h4  class="h4">Principais Blocos Econômicos</h4>
+
+<p class="ppp">Conheça os maiores blocos econômicos do mundo:</p>
+
+<div class="blocos-grid">
+
+
+<a href="ue.html">
+<div class="bloco">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS9z-f2CueJNSbpNycSQN1vRXWGA2f1ospyA&s">
+<h4>União Europeia</h4>
+</div>
+</a>
+
+
+
+<a href="nafta.html">
+<div class="bloco">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZFJPywg9DqBFv51vOx3YTGHXMoBKWT6SPPw&s">
+<h4>NAFTA / USMCA
+</h4>
+</div>
+</a>
+
+
+
+
+
+<a href="mercosul.html">
+<div class="bloco">
+<img src="https://bmj.com.br/wp-content/uploads/2017/05/Mercosul-001.jpg">
+<h4>Mercosul</h4>
+</div>
+</a>
+
+
+
+<a href="asean.html">
+<div class="bloco">
+<img src="https://16minionuomc2015.wordpress.com/wp-content/uploads/2015/09/asean2.jpg">
+<h4>ASEAN</h4>
+</div>
+</a>
+
+
+
+
+
+
+
+
+
+
+
+
+</div>
+
+</section>
+
+</body>
+</html>
